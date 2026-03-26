@@ -1,0 +1,23 @@
+body {
+	margin: 0;
+	padding: 0;
+	height: 100vh;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	background-color: #000;
+}
+
+#dog {
+	cursor: pointer;
+	transition: transform 0s;
+	width: 5vw;
+}
+
+#dog.awake.turn-left {
+	transform: scaleX(-1);
+}
+
+#dog.awake.turn-right {
+	transform: scaleX(1);
+}
